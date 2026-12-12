@@ -5,4 +5,4 @@ resources:
 images:
 - name: ghcr.io/dana/ainulindale-api
   newName: ghcr.io/dana/ainulindale-api
-  newTag: 3a42911b4672210817da4115ab0748e58adc374e
+  newTag: 65546570956da39fb7426037c875708840b192e7
